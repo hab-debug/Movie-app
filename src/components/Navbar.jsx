@@ -1,11 +1,9 @@
-import React, { useState, useContext } from "react";
+import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { ThemeContext } from "../context/ThemeContext";
 import "./Navbar.css";
 
 const Navbar = () => {
   const [isMobileMenu, setIsMobileMenu] = useState(false);
-  const { theme, toggleTheme } = useContext(ThemeContext);
   const location = useLocation();
 
   const links = [
@@ -19,7 +17,7 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className={`navbar ${theme}`}>
+    <nav className="navbar">
       <div className="navbar-container">
         
         <Link to="/" className="logo">
@@ -40,8 +38,6 @@ const Navbar = () => {
             </li>
           ))}
         </ul>
-
-       
 
         {/* Mobile Menu Icon */}
         <div
