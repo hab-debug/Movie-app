@@ -41,10 +41,7 @@ const Navbar = () => {
           ))}
         </ul>
 
-        {/* Theme Toggle */}
-        <button className="theme-toggle" onClick={toggleTheme}>
-          {theme === "light" ? "🌙" : "☀️"}
-        </button>
+       
 
         {/* Mobile Menu Icon */}
         <div
