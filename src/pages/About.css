@@ -1,0 +1,86 @@
+/* ABOUT PAGE */
+.about-page{
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color:white;
+}
+
+/* HERO SECTION */
+.about-hero{
+  position:relative;
+  height:400px;
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  margin-bottom:50px;
+}
+
+.hero-overlay{
+  background: rgba(0,0,0,0.6);
+  padding:20px 30px;
+  margin-left:8%;
+  border-radius:8px;
+  max-width:600px;
+}
+
+.hero-overlay h1{
+  font-size:36px;
+  margin-bottom:10px;
+}
+
+.hero-overlay p{
+  font-size:16px;
+  line-height:1.5;
+}
+
+/* ABOUT INFO */
+.about-info{
+  padding:0 8% 50px 8%;
+  background:#121212;
+}
+
+.info-container{
+  max-width:800px;
+  margin:auto;
+}
+
+.info-container h2{
+  font-size:28px;
+  margin-bottom:15px;
+}
+
+.info-container p{
+  font-size:16px;
+  line-height:1.6;
+  margin-bottom:20px;
+}
+
+.info-container ul{
+  list-style-type: disc;
+  margin-left:20px;
+}
+
+.info-container li{
+  margin-bottom:10px;
+  font-size:16px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width:1024px){
+  .hero-overlay h1{
+    font-size:28px;
+  }
+}
+
+@media screen and (max-width:768px){
+  .hero-overlay{
+    margin-left:5%;
+    padding:15px 20px;
+  }
+}
+
+@media screen and (max-width:480px){
+  .hero-overlay h1{
+    font-size:22px;
+  }
+}

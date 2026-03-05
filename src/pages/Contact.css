@@ -1,0 +1,102 @@
+/* CONTACT PAGE */
+.contact-page{
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color:white;
+}
+
+/* HERO SECTION */
+.contact-hero{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:30px;
+  padding:50px 8%;
+  background:#121212;
+}
+
+.contact-hero img{
+  width:400px;
+  max-width:100%;
+  border-radius:10px;
+}
+
+.hero-text{
+  max-width:500px;
+}
+
+.hero-text h1{
+  font-size:36px;
+  margin-bottom:15px;
+}
+
+.hero-text p{
+  font-size:16px;
+  line-height:1.6;
+}
+
+/* FORM SECTION */
+.contact-form-section{
+  padding:50px 8%;
+  background:#1e1e1e;
+  display:flex;
+  justify-content:center;
+}
+
+.contact-form{
+  width:100%;
+  max-width:500px;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding:12px;
+  border:none;
+  border-radius:6px;
+  font-size:14px;
+}
+
+.contact-form textarea{
+  resize:none;
+  min-height:120px;
+}
+
+.contact-form button{
+  padding:12px;
+  border:none;
+  border-radius:6px;
+  background:#e50914;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:all 0.3s;
+}
+
+.contact-form button:hover{
+  background:#b20710;
+}
+
+.success-msg{
+  color:#4BB543;
+  font-weight:bold;
+  margin-top:10px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width:1024px){
+  .contact-hero{
+    flex-direction:column;
+  }
+  .hero-text h1{
+    font-size:28px;
+  }
+}
+
+@media screen and (max-width:480px){
+  .hero-text h1{
+    font-size:22px;
+  }
+}

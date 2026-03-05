@@ -1,0 +1,72 @@
+/* TRENDING PAGE */
+.trending-page{
+  padding:50px 8%;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color:white;
+}
+
+.trending-page h1{
+  font-size:36px;
+  margin-bottom:30px;
+  text-align:center;
+}
+
+/* GRID */
+.trending-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  gap:20px;
+}
+
+/* CARD */
+.trending-card{
+  background:#1e1e1e;
+  border-radius:8px;
+  overflow:hidden;
+  text-decoration:none;
+  color:white;
+  transition: transform 0.3s;
+}
+
+.trending-card img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+}
+
+.trending-card:hover{
+  transform:scale(1.05);
+}
+
+.trending-info{
+  padding:10px;
+}
+
+.trending-info h3{
+  font-size:18px;
+  margin-bottom:6px;
+}
+
+.trending-info p{
+  font-size:14px;
+  margin:0;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width:1024px){
+  .trending-card img{
+    height:250px;
+  }
+}
+
+@media screen and (max-width:768px){
+  .trending-card img{
+    height:200px;
+  }
+}
+
+@media screen and (max-width:480px){
+  .trending-card img{
+    height:150px;
+  }
+}

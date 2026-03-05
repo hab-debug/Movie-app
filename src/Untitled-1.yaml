@@ -1,0 +1,23 @@
+/ Expanded sample movie data
+const sampleMovies = [
+  { id: 1, title: "Inception", year: 2010, genre: "Sci-Fi", rating: "8.8", image: "https://via.placeholder.com/300x400?text=Inception" },
+  { id: 2, title: "Interstellar", year: 2014, genre: "Adventure", rating: "8.6", image: "https://via.placeholder.com/300x400?text=Interstellar" },
+  { id: 3, title: "Avengers: Endgame", year: 2019, genre: "Action", rating: "8.4", image: "https://via.placeholder.com/300x400?text=Endgame" },
+  { id: 4, title: "The Dark Knight", year: 2008, genre: "Action", rating: "9.0", image: "https://via.placeholder.com/300x400?text=Dark+Knight" },
+  { id: 5, title: "Titanic", year: 1997, genre: "Romance", rating: "7.8", image: "https://via.placeholder.com/300x400?text=Titanic" },
+  { id: 6, title: "The Matrix", year: 1999, genre: "Sci-Fi", rating: "8.7", image: "https://via.placeholder.com/300x400?text=Matrix" },
+  { id: 7, title: "Gladiator", year: 2000, genre: "Action", rating: "8.5", image: "https://via.placeholder.com/300x400?text=Gladiator" },
+  { id: 8, title: "Forrest Gump", year: 1994, genre: "Drama", rating: "8.8", image: "https://via.placeholder.com/300x400?text=Forrest+Gump" },
+  { id: 9, title: "Jurassic Park", year: 1993, genre: "Adventure", rating: "8.1", image: "https://via.placeholder.com/300x400?text=Jurassic+Park" },
+  { id: 10, title: "Avatar", year: 2009, genre: "Sci-Fi", rating: "7.8", image: "https://via.placeholder.com/300x400?text=Avatar" },
+  { id: 11, title: "The Lion King", year: 1994, genre: "Animation", rating: "8.5", image: "https://via.placeholder.com/300x400?text=Lion+King" },
+  { id: 12, title: "Pirates of the Caribbean", year: 2003, genre: "Adventure", rating: "8.0", image: "https://via.placeholder.com/300x400?text=Pirates" },
+  { id: 13, title: "Harry Potter", year: 2001, genre: "Fantasy", rating: "7.6", image: "https://via.placeholder.com/300x400?text=Harry+Potter" },
+  { id: 14, title: "Spider-Man: No Way Home", year: 2021, genre: "Action", rating: "8.3", image: "https://via.placeholder.com/300x400?text=Spider-Man" },
+  { id: 15, title: "Black Panther", year: 2018, genre: "Action", rating: "7.3", image: "https://via.placeholder.com/300x400?text=Black+Panther" },
+  { id: 16, title: "Shrek", year: 2001, genre: "Animation", rating: "7.9", image: "https://via.placeholder.com/300x400?text=Shrek" },
+  { id: 17, title: "Toy Story", year: 1995, genre: "Animation", rating: "8.3", image: "https://via.placeholder.com/300x400?text=Toy+Story" },
+  { id: 18, title: "The Godfather", year: 1972, genre: "Crime", rating: "9.2", image: "https://via.placeholder.com/300x400?text=Godfather" },
+  { id: 19, title: "The Shawshank Redemption", year: 1994, genre: "Drama", rating: "9.3", image: "https://via.placeholder.com/300x400?text=Shawshank" },
+  { id: 20, title: "Dune", year: 2021, genre: "Sci-Fi", rating: "8.2", image: "https://via.placeholder.com/300x400?text=Dune" },
+];

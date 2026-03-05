@@ -11,3 +11,59 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+body.dark {
+  background-color: #111;
+  color: white;
+}
+
+body.light {
+  background-color: #f4f4f4;
+  color: #111;
+}
+
+.filter-buttons button,
+.pagination button {
+  margin: 5px;
+  padding: 8px 14px;
+  border: none;
+  cursor: pointer;
+  background: #333;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.filter-buttons button.active,
+.pagination button.active {
+  background: #e50914;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.hero {
+  position: relative;
+}
+
+.hero img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 40%;
+  left: 10%;
+  color: white;
+}
+
+.hero-overlay button {
+  padding: 10px 20px;
+  background: #e50914;
+  border: none;
+  color: white;
+  cursor: pointer;
+}

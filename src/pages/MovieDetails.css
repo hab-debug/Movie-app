@@ -1,0 +1,131 @@
+/* MOVIE DETAILS PAGE */
+.movie-details-page{
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color:white;
+}
+
+/* HERO SECTION */
+.movie-hero{
+  height:500px;
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  padding-left:50px;
+  position:relative;
+}
+
+.movie-hero::after{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.movie-hero-content{
+  position:relative;
+  max-width:600px;
+  z-index:1;
+}
+
+.movie-hero-content h1{
+  font-size:36px;
+  margin-bottom:10px;
+}
+
+.movie-hero-content p{
+  font-size:16px;
+  margin-bottom:10px;
+}
+
+.watchlist-btn{
+  padding:10px 20px;
+  background:#e50914;
+  border:none;
+  border-radius:6px;
+  color:white;
+  cursor:pointer;
+  transition:all 0.3s;
+}
+
+.watchlist-btn:hover{
+  background:#b20710;
+}
+
+/* RELATED MOVIES */
+.related-movies{
+  padding:50px 8%;
+}
+
+.related-movies h2{
+  font-size:28px;
+  margin-bottom:30px;
+}
+
+.related-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+  gap:20px;
+}
+
+.related-card{
+  background:#1e1e1e;
+  border-radius:8px;
+  overflow:hidden;
+  text-decoration:none;
+  color:white;
+  transition: transform 0.3s;
+}
+
+.related-card img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+}
+
+.related-card:hover{
+  transform:scale(1.05);
+}
+
+.related-card h4{
+  padding:10px;
+  font-size:16px;
+  text-align:center;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width:1024px){
+  .movie-hero{
+    height:400px;
+    padding-left:30px;
+  }
+  .movie-hero-content h1{
+    font-size:28px;
+  }
+}
+
+@media screen and (max-width:768px){
+  .movie-hero{
+    height:300px;
+    padding-left:20px;
+  }
+  .movie-hero-content h1{
+    font-size:24px;
+  }
+}
+
+@media screen and (max-width:480px){
+  .movie-hero{
+    height:250px;
+    padding-left:10px;
+  }
+  .movie-hero-content h1{
+    font-size:20px;
+  }
+  .related-card img{
+    height:150px;
+  }
+}
